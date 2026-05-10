@@ -61,17 +61,6 @@ func init_room() -> void:
 			room[row].append(0)
 
 # choosing random direction for walker to go
-func rand_dir() -> Vector2:
-	match randi_range(0, 4):
-		0:
-			return Vector2.UP
-		1:
-			return Vector2.LEFT
-		2:
-			return Vector2.DOWN
-		_:
-			return Vector2.RIGHT
-
 #
 func create_floors() -> void:
 	while iteration <= amount_of_iterations:
